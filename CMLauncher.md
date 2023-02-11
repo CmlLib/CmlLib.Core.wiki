@@ -25,7 +25,7 @@ foreach (var v in versions)
     Console.WriteLine(v.Name);
 }
 
-var process = await launcher.CreateProcess("1.16.5", new MLaunchOption
+var process = await launcher.CreateProcessAsync("1.16.5", new MLaunchOption
 {
     MaximumRamMb = 2048,
     Session = MSession.GetOfflineSession("hello123"),
